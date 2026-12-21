@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+*.Rproj
+.DS_Store
+Rplots.pdf
+*.Rcheck/
+*.tar.gz
+.RData
+.Ruserdata
+*.zip
+*.zip.sha256
+reproducibility/
+submission/

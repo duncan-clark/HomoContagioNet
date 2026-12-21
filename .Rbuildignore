@@ -1,0 +1,7 @@
+^.*[.]Rproj$
+^[.]Rproj[.]user$
+^[.]git$
+^[.]gitignore$
+^HomoContagioNet[.]Rcheck$
+^HomoContagioNet_.*[.]tar[.]gz$
+^Rplots[.]pdf$

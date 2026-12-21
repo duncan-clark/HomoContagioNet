@@ -1,0 +1,26 @@
+Package: HomoContagioNet
+Title: Sensitivity Analysis for Network Contagion and Homophily
+Version: 0.1.0
+Authors@R:
+    person("Duncan A.", "Clark", email = "dac6@williams.edu", role = c("aut", "cre"))
+Author: Duncan A. Clark [aut, cre]
+Maintainer: Duncan A. Clark <dac6@williams.edu>
+Description: Estimates standardized risk ratios for contagion on fixed networks
+    with two waves of binary outcomes. Provides actor-sharing inference and
+    sensitivity analyses for latent homophily calibrated against measured
+    vertex attributes or based on supplied bias factors. Includes an
+    exploratory two-dimensional latent-position adjustment.
+URL: https://github.com/duncan-clark/HomoContagioNet
+License: GPL-3
+Imports:
+    graphics,
+    network,
+    stats,
+    utils,
+    withr
+Suggests:
+    testthat (>= 3.0.0)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
